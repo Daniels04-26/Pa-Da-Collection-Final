@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pa&Dan Collection – Tu tiempo, tu estilo</title>
+  <meta name="description" content="Relojes para hombre, mujer y niños. Pago contraentrega en Bogotá. Pa&Dan Collection." />
+  <link rel="stylesheet" href="./styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand">
+        <img src="./assets/logo.jpg" alt="Pa&Dan Collection" class="logo" />
+        <div class="brand-text">
+          <h1>Pa&Dan Collection</h1>
+          <p>Tu tiempo, tu estilo</p>
+        </div>
+      </div>
+      <nav class="actions">
+        <a href="#catalogo" class="btn ghost">Ver catálogo</a>
+        <a href="https://wa.me/573227673152" target="_blank" class="btn">WhatsApp</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-inner">
+      <div class="hero-copy">
+        <p class="eyebrow">Colección 2025</p>
+        <h2>¿Aún no sabes qué regalar?</h2>
+        <p>Regala tiempo y estilo con nuestros relojes para él, para ella y para los peques. Diseños elegantes, modernos y listos para sorprender.</p>
+        <div class="hero-cta">
+          <a href="#catalogo" class="btn">Explorar relojes</a>
+          <a href="https://wa.me/573227673152?text=Hola%20Pa%26Dan%20Collection%2C%20quisiera%20asesor%C3%ADa%20para%20elegir%20un%20reloj" target="_blank" class="btn ghost">Asesor en línea</a>
+        </div>
+        <ul class="bullets">
+          <li>✔ Garantía por defecto de fabricación</li>
+          <li>✔ Pago <strong>contraentrega</strong> en Bogotá</li>
+          <li>✔ Atención rápida por WhatsApp</li>
+        </ul>
+      </div>
+      <div class="hero-card">
+        <img src="./assets/tissot_black.jpg" alt="Reloj destacado" />
+      </div>
+    </div>
+  </section>
+
+  <section id="catalogo" class="catalogo">
+    <div class="container">
+      <h3 class="section-title">Catálogo</h3>
+      <div id="grid" class="grid"></div>
+    </div>
+  </section>
+
+  <section class="cta-banner">
+    <div class="container banner-inner">
+      <div>
+        <h4>¿Listo para sorprender?</h4>
+        <p>Agrega tus modelos favoritos al carrito y confirma tu pedido por WhatsApp. ¡Fácil, rápido y seguro!</p>
+      </div>
+      <a id="checkout-top" class="btn disabled">Finalizar pedido (0)</a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="brand small">
+        <img src="./assets/logo.jpg" alt="Pa&Dan Collection" class="logo" />
+        <div class="brand-text">
+          <strong>Pa&Dan Collection</strong>
+          <span>Tu tiempo, tu estilo</span>
+        </div>
+      </div>
+      <div class="foot-right">
+        <span>© <span id="year"></span> Pa&Dan Collection. Todos los derechos reservados.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Cart Drawer -->
+  <div id="cart" class="cart hidden">
+    <div class="cart-header">
+      <strong>Tu carrito</strong>
+      <button id="closeCart" aria-label="Cerrar">✕</button>
+    </div>
+    <div id="cartItems" class="cart-items"></div>
+    <div class="cart-footer">
+      <div class="cart-total">Total: <strong id="cartTotal">$0</strong></div>
+      <a id="checkout" class="btn wfull">Finalizar por WhatsApp</a>
+    </div>
+  </div>
+
+  <button id="floatingCart" class="floating-cart hidden">🛒 (0)</button>
+
+  <script src="./app.js"></script>
+</body>
+</html>
